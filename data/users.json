@@ -1,0 +1,26 @@
+[
+  {
+    "username": "vrush",
+    "email": "vrush@example.com",
+    "password": "admin@123",
+    "role": "ADMIN"
+  },
+  {
+    "username": "dakshat1308",
+    "email": "dakshat@example.com",
+    "password": "student123@123",
+    "role": "STUDENT"
+  },
+  {
+    "username": "yash092",
+    "email": "yash@example.com",
+    "password": "student123@123",
+    "role": "STUDENT"
+  },
+   {
+    "username": "netru@121",
+    "email": "netruwarke121@gmail.com",
+    "password":"hello@121",
+    "role": "STUDENT"
+  }
+]

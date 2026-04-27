@@ -1,0 +1,179 @@
+{
+  "id": "aptitude-special-course",
+  "title": "APTITUDE SPECIAL COURSE",
+  "batch": "Special Sigma Batch",
+  "description": "Comprehensive Aptitude and Technical Skill Building Course featuring interactive quizzes and tasks.",
+  "thumbnailUrl": "https://picsum.photos/seed/aptitude/800/600",
+  "isPublished": true,
+  "isPublic": true,
+  "modules": [
+    {
+      "id": "mod-python",
+      "title": "Python Programming",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "les-py-quiz",
+          "title": "Python Basics Quiz",
+          "type": "QUIZ",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "quizData": {
+            "questions": [
+              {
+                "id": "q1",
+                "question": "What is the correct syntax to output 'Hello World' in Python?",
+                "options": ["p('Hello World')", "print('Hello World')", "echo('Hello World')", "printf('Hello World')"],
+                "correctAnswer": 1
+              },
+              {
+                "id": "q2",
+                "question": "Which of these is NOT a valid variable name in Python?",
+                "options": ["_my_var", "myVar", "2myVar", "my_var2"],
+                "correctAnswer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "les-py-task",
+          "title": "Python Environment Setup Task",
+          "type": "TASK",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "taskData": {
+            "type": "PAGE",
+            "content": "<h1>Python Setup Guide</h1><p>Follow these steps to set up your environment:</p><ul><li>Download Python from python.org</li><li>Install VS Code</li><li>Run your first 'Hello World' script</li></ul>",
+            "downloadUrl": "https://docs.python.org/3/tutorial/index.html"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-html",
+      "title": "HTML Fundamentals",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "les-html-quiz",
+          "title": "HTML5 Elements Quiz",
+          "type": "QUIZ",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "quizData": {
+            "questions": [
+              {
+                "id": "h1",
+                "question": "Which tag is used to create a hyperlink?",
+                "options": ["<link>", "<a>", "<href>", "<url>"],
+                "correctAnswer": 1
+              },
+              {
+                "id": "h2",
+                "question": "What does semantic HTML mean?",
+                "options": ["HTML with CSS", "HTML with JavaScript", "HTML where tags describe their meaning", "HTML with images"],
+                "correctAnswer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "les-html-task",
+          "title": "Build a Simple Portfolio Page",
+          "type": "TASK",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "taskData": {
+            "type": "PAGE",
+            "content": "<h1>Task: Basic Portfolio</h1><p>Create an index.html file with the following sections:</p><ul><li>Header with your name</li><li>About Me paragraph</li><li>Contact footer</li></ul>",
+            "downloadUrl": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-css",
+      "title": "CSS Styling",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "les-css-quiz",
+          "title": "CSS Layout Quiz",
+          "type": "QUIZ",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "quizData": {
+            "questions": [
+              {
+                "id": "c1",
+                "question": "Which property is used to change the background color?",
+                "options": ["color", "bgcolor", "background-color", "fill"],
+                "correctAnswer": 2
+              },
+              {
+                "id": "c2",
+                "question": "How do you select an element with id 'header'?",
+                "options": [".header", "#header", "*header", "@header"],
+                "correctAnswer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "les-css-task",
+          "title": "Responsive Layout Challenge",
+          "type": "TASK",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "taskData": {
+            "type": "PAGE",
+            "content": "<h1>Challenge: Flexbox</h1><p>Use display: flex to create a 3-column navigation bar that stacks on mobile devices.</p>",
+            "downloadUrl": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-dsa",
+      "title": "Data Structures & Algorithms",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "les-dsa-quiz",
+          "title": "Sorting Algorithms Quiz",
+          "type": "QUIZ",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "quizData": {
+            "questions": [
+              {
+                "id": "d1",
+                "question": "What is the average time complexity of QuickSort?",
+                "options": ["O(n)", "O(n log n)", "O(n^2)", "O(log n)"],
+                "correctAnswer": 1
+              },
+              {
+                "id": "d2",
+                "question": "Which data structure uses LIFO principle?",
+                "options": ["Queue", "Linked List", "Stack", "Heap"],
+                "correctAnswer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "les-dsa-task",
+          "title": "Implement a Linked List",
+          "type": "TASK",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "taskData": {
+            "type": "PAGE",
+            "content": "<h1>Task: Singly Linked List</h1><p>Write a class for a Node and a LinkedList that supports:</p><ul><li>Append</li><li>Prepend</li><li>Delete by value</li></ul>",
+            "downloadUrl": "https://visualgo.net/en/list"
+          }
+        }
+      ]
+    }
+  ]
+}

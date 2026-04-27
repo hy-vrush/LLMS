@@ -1,0 +1,27 @@
+{
+  "id": "course-1777216990485",
+  "title": "Aptitude Preparation (Hinglish)",
+  "batch": "Sigma 9.0 | Access until 25 Apr 2028",
+  "description": "This batch contains Aptitude resources in Hinglish\nLanguage.",
+  "thumbnailUrl": "https://res.cloudinary.com/duad2kq0p/image/upload/v1777211489/Gemini_Generated_Image_8m43o38m43o38m43_qsfxkh.png",
+  "isPublished": false,
+  "modules": [
+    {
+      "id": "dmwyd57hg",
+      "title": "2. Live Session (Recordings)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "azmt3j9xw",
+          "title": "Orientation Session (Groupl-1)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fa4d4844b12db896fb2ea1bd105ced6317165958.m3u8",
+          "isLocked": false
+        }
+      ]
+    }
+  ],
+  "isPublic": false
+}

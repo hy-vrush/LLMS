@@ -1,0 +1,38 @@
+{
+  "id": "course-1776626952217",
+  "title": "Al PROJECTS MODULE",
+  "batch": "Access until 17 Jul 2027",
+  "description": "This module contains the Al Major\nprojects of the AI/ML Batch.",
+  "thumbnailUrl": "https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/custom/400x0_8f091102744eb5c94b9757a999be9f0b.jpg",
+  "isPublished": false,
+  "modules": [
+    {
+      "id": "5e43rvj44",
+      "title": "Important Note",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "oqj3qhjcq",
+          "title": "Welcome to Al Projects Module!",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/d5eeb5eb30e3ef19cef0f467c875c2c1237c2f2c.m3u8",
+          "isLocked": false
+        }
+      ]
+    },
+    {
+      "id": "em0i52ty3",
+      "title": "l. Intelligent Al Attendance - Face & Voice",
+      "defaultType": "DYNAMIC",
+      "lessons": []
+    },
+    {
+      "id": "5eukqjqk4",
+      "title": "II. Intelligent Al Attendance (Phase 2)",
+      "defaultType": "DYNAMIC",
+      "lessons": []
+    }
+  ]
+}

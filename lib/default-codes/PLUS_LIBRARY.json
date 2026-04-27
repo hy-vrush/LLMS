@@ -1,0 +1,27 @@
+{
+  "id": "course-1777217046939",
+  "title": "PLUS LIBRARY",
+  "batch": "Sigma 9.0 | Access until 25 Apr 2028",
+  "description": "This Library is a collection of Previous Year Questions\nasked by companies like Google, Microsoft, Amazon,\nAtlassian & many more.",
+  "thumbnailUrl": "https://res.cloudinary.com/duad2kq0p/image/upload/v1777209770/400x0_7785d19dd27cf1275e66be961141f5e0_i2phnv.jpg",
+  "isPublished": false,
+  "modules": [
+    {
+      "id": "x9q3cjogv",
+      "title": "2. Live Session (Recordings)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "ajqgsy714",
+          "title": "Orientation Session (Groupl-1)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fa4d4844b12db896fb2ea1bd105ced6317165958.m3u8",
+          "isLocked": false
+        }
+      ]
+    }
+  ],
+  "isPublic": false
+}

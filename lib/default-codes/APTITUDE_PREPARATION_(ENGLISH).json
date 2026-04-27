@@ -1,0 +1,27 @@
+{
+  "id": "course-1777216826089",
+  "title": "APTITUDE PREPARATION (ENGLISH)",
+  "batch": "Sigma 9.0",
+  "description": "This course contains Aptitude Preparation in English\nLanguage.",
+  "thumbnailUrl": "https://res.cloudinary.com/duad2kq0p/image/upload/v1777209890/copy_of_gemini_generated_image_jekih9jekih9jeki_1_l3hdjy_7f5c9c.png",
+  "isPublished": false,
+  "modules": [
+    {
+      "id": "5wljbkf4i",
+      "title": "2. Live Session (Recordings)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "e4fjlsi2u",
+          "title": "2. Live Session (Recordings)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fa4d4844b12db896fb2ea1bd105ced6317165958.m3u8",
+          "isLocked": false
+        }
+      ]
+    }
+  ],
+  "isPublic": false
+}

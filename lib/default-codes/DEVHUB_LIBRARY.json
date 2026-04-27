@@ -1,0 +1,27 @@
+{
+  "id": "course-1777217098443",
+  "title": "DEVHUB LIBRARY",
+  "batch": "Sigma 9.0 | Access until 25 Apr 2028",
+  "description": "This is the Library of Projects & Advance Dev\nModules for Full Stack Web Development.",
+  "thumbnailUrl": "https://res.cloudinary.com/duad2kq0p/image/upload/v1777210095/copy_of_gemini_generated_image_yp9v3cyp9v3cyp9v_jyfach_e911e2.png",
+  "isPublished": false,
+  "modules": [
+    {
+      "id": "3isf3pm27",
+      "title": "2. Live Session (Recordings)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "k849257oe",
+          "title": "Orientation Session (Groupl-1)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fa4d4844b12db896fb2ea1bd105ced6317165958.m3u8",
+          "isLocked": false
+        }
+      ]
+    }
+  ],
+  "isPublic": false
+}

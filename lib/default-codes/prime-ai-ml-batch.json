@@ -1,0 +1,178 @@
+{
+  "id": "course-1775322842787",
+  "title": "PRIME: AI/ML BATCH",
+  "batch": "Demo Batch 2024",
+  "description": "Complete AI/ML Batch to become job ready in 4.5 months!.",
+  "thumbnailUrl": "https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/custom/400x0_8869a5c4c20a79bcc52a0a5e7dc1dbc1.jpg",
+  "isPublished": true,
+  "progress": 0,
+  "modules": [
+    {
+      "id": "m-3akfuc",
+      "title": "2. Live Session (Recordings)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "l-ndna2i",
+          "title": "Orientation Session (Groupl-1)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fa4d4844b12db896fb2ea1bd105ced6317165958.m3u8",
+          "duration": "1:39:37"
+        },
+        {
+          "id": "l-p1jlha",
+          "title": "Orientation Session (Groupl-2)",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/88fbf4f1ad548dfeb8d3cb82ffdcf2e8a4f864a6.m3u8"
+        },
+        {
+          "id": "l-uvizgp",
+          "title": "GSOC Mentorship Session",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/c0e4127d1c8476e3f2eaf99e74d5892276ce3931.m3u8"
+        },
+        {
+          "id": "l-vlqrez",
+          "title": "Resume Mentorship Session",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/52a8a668f66d5b8bfd3f114bcc114e49eb301a43.m3u8"
+        },
+        {
+          "id": "l-0cf9rf",
+          "title": "Resume Mentorship Session",
+          "type": "PDF",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "url": "https://drive.google.com/file/d/1joohGsqKrapMVd2gcguCOYw1XnFncbvM/preview"
+        }
+      ]
+    },
+    {
+      "id": "m-mnnb6h",
+      "title": "3. Course Introduction",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "l-vkbv4s",
+          "title": "Cowse Objective",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/63aeff88e944378d3a8278ff6884982f74185cfb.m3u8"
+        },
+        {
+          "id": "l-nf03m9",
+          "title": "What will we Learn?",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/46e9f750ccf6c76fb09604f20930d245e634529d.m3u8"
+        },
+        {
+          "id": "l-dpde3d",
+          "title": "Schedule",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/ebcef255ab7723d1ae842cb694f69615f04ae8da.m3u8"
+        },
+        {
+          "id": "l-acgoh7",
+          "title": "Why did we choose Python?",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/f2b7832cfa7bae2cb0347e763544aa354d643da4.m3u8"
+        },
+        {
+          "id": "l-dpp6js",
+          "title": "Tools to Install",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/fee75a0ccb9134afb48d57517a664854a466685e.m3u8"
+        },
+        {
+          "id": "l-s79hwg",
+          "title": "Installation Guide",
+          "type": "PDF",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "url": "https://drive.google.com/file/d/1_sh1Vm3tyT9b4xGnrgn64IRLn_UohOdP/preview"
+        },
+        {
+          "id": "l-1b1nje",
+          "title": "Using Visual Studio Code",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/70073f9f96361fd63291625843f908c8c03fcd9a.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "m-2jp39y",
+      "title": "4. Python Fundamentals (Part 1)",
+      "defaultType": "DYNAMIC",
+      "lessons": [
+        {
+          "id": "l-8gb14x",
+          "title": "Our First Program",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/9b847092757f4ae3460f3d91fa835c92b7d2f1a8.m3u8",
+          "duration": "5:54"
+        },
+        {
+          "id": "l-s494pl",
+          "title": "Variables in Python",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/ae64ffcef138b412a5ce691c3af8d48d2da1d724.m3u8"
+        },
+        {
+          "id": "l-15l7am",
+          "title": "Data Types in Python",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/7d7d1dbcf27ac459e0d4c13b5c2c1c802df4fe1f.m3u8",
+          "duration": "3:19"
+        },
+        {
+          "id": "l-t10rfb",
+          "title": "Keywords & Comments",
+          "type": "VIDEO",
+          "source": "DYNAMIC",
+          "isLocked": false,
+          "videoSource": "DIRECT",
+          "url": "https://embed-cloudfront.wistia.com/deliveries/2c127a3b0388d8cea5d808e0462e62212a140255.m3u8",
+          "duration": "3:32"
+        }
+      ]
+    }
+  ]
+}
